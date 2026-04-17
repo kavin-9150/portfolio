@@ -1,0 +1,332 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+.navbar {
+    background: linear-gradient(90deg, #0e0e0f 0%, #1a1a1d 100%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 30px;
+    font-family: 'Poppins', sans-serif;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.35);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 22px;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar li {
+    list-style: none;
+}
+
+
+.navbar li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 6px 10px;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+.navbar li a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -4px;
+    background-color: #f4c542;  /* gold accent */
+    transition: width 0.3s ease;
+}
+
+.navbar li a:hover::after {
+    width: 100%;
+}
+
+
+.navbar li a:hover {
+    color: #f4c542;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 16px 20px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+        margin-top: 14px;
+    }
+
+    .navbar li a {
+        font-size: 16px;
+        width: 100%;
+        padding: 10px 6px;
+    }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+.navbar {
+    background: linear-gradient(90deg, #0e0e0f 0%, #1a1a1d 100%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 30px;
+    font-family: 'Poppins', sans-serif;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.35);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 22px;
+    padding: 0;
+    margin: 0;
+}
+
+
+.navbar li {
+    list-style: none;
+}
+
+/* NAV LINKS */
+.navbar li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 6px 10px;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+/* Hover underline animation */
+.navbar li a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -4px;
+    background-color: #f4c542;  /* gold accent */
+    transition: width 0.3s ease;
+}
+
+.navbar li a:hover::after {
+    width: 100%;
+}
+
+/* Hover text color */
+.navbar li a:hover {
+    color: #f4c542;
+}
+
+/* RESPONSIVE FOR MOBILE */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 16px 20px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+        margin-top: 14px;
+    }
+
+    .navbar li a {
+        font-size: 16px;
+        width: 100%;
+        padding: 10px 6px;
+    }
+}
+/* Import modern UI font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* NAVBAR WRAPPER */
+.navbar {
+    background: linear-gradient(90deg, #0e0e0f 0%, #1a1a1d 100%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 30px;
+    font-family: 'Poppins', sans-serif;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.35);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* NAV MENU */
+.navbar ul {
+    display: flex;
+    gap: 22px;
+    padding: 0;
+    margin: 0;
+}
+
+/* LIST ITEMS */
+.navbar li {
+    list-style: none;
+}
+
+/* NAV LINKS */
+.navbar li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 6px 10px;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+/* Hover underline animation */
+.navbar li a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -4px;
+    background-color: #f4c542;  /* gold accent */
+    transition: width 0.3s ease;
+}
+
+.navbar li a:hover::after {
+    width: 100%;
+}
+
+/* Hover text color */
+.navbar li a:hover {
+    color: #f4c542;
+}
+
+/* RESPONSIVE FOR MOBILE */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 16px 20px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+        margin-top: 14px;
+    }
+
+    .navbar li a {
+        font-size: 16px;
+        width: 100%;
+        padding: 10px 6px;
+    }
+}
+/* Import modern UI font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* NAVBAR WRAPPER */
+.navbar {
+    background: linear-gradient(90deg, #0e0e0f 0%, #1a1a1d 100%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 30px;
+    font-family: 'Poppins', sans-serif;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.35);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* NAV MENU */
+.navbar ul {
+    display: flex;
+    gap: 22px;
+    padding: 0;
+    margin: 0;
+}
+
+/* LIST ITEMS */
+.navbar li {
+    list-style: none;
+}
+
+/* NAV LINKS */
+.navbar li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 6px 10px;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+/* Hover underline animation */
+.navbar li a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -4px;
+    background-color: #f4c542;  /* gold accent */
+    transition: width 0.3s ease;
+}
+
+.navbar li a:hover::after {
+    width: 100%;
+}
+
+/* Hover text color */
+.navbar li a:hover {
+    color: #f4c542;
+}
+
+/* RESPONSIVE FOR MOBILE */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 16px 20px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+        margin-top: 14px;
+    }
+
+    .navbar li a {
+        font-size: 16px;
+        width: 100%;
+        padding: 10px 6px;
+    }
+  
+}
+.navbar h1{
+    color: #ffffff;
+}  
+
+

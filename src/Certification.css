@@ -1,0 +1,70 @@
+.cert-container {
+  padding: 50px 20px;
+  background: #ffffff;
+  color: black;
+  font-family: "Poppins", sans-serif;
+}
+
+.cert-title {
+  font-size: 32px;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 35px;
+  color: #0d1a42;
+}
+
+/* Grid layout */
+.cert-grid {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+}
+
+/* Card styling */
+.cert-card {
+  background: #fafafa;
+  padding: 22px;
+  border-radius: 14px;
+  border: 1px solid #e3e3e3;
+  box-shadow: 0px 8px 22px rgba(0,0,0,0.05);
+  transition: 0.3s ease;
+}
+
+.cert-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 12px 28px rgba(0,0,0,0.10);
+}
+
+/* Text inside card */
+.cert-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0b3ea8;
+  margin-bottom: 6px;
+}
+
+.cert-provider {
+  font-size: 14px;
+  font-weight: 600;
+  color: #2d71ff;
+  margin-bottom: 8px;
+}
+
+.cert-details {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.5;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .cert-title {
+    font-size: 28px;
+  }
+
+  .cert-card {
+    padding: 18px;
+  }
+}
